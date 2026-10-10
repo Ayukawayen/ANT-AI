@@ -207,7 +207,7 @@ function updatePostContentNode(node, content, reasoning, model) {
 	
 	textNode.innerHTML = '';
 	
-	let text = mapPostText(content);
+	let text = mapPostText(content||'');
 
 	let reasonNode = document.getElementById('html_post_reasoning').content.cloneNode(true);
 	textNode.appendChild(reasonNode);

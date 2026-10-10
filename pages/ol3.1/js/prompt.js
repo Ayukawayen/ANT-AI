@@ -148,7 +148,7 @@ function buildMessages(options) {
 				let post = posts[reversedPostKeys[i]];
 				if(!post) continue;
 				
-				let content = mapPostText(post.content);
+				let content = mapPostText(post.content||'');
 				
 				countToken += estimateCountToken(content);
 				if(countToken > contentLimit) break;
